@@ -24,6 +24,7 @@
 - **[Rotap](https://github.com/max1874/rotap)** — Record what your Mac is playing, optionally mixed with your mic. No virtual driver.
 - **[OpenKeyboardCleanTool](https://github.com/max1874/open-keyboard-clean-tool)** — Lock the keyboard while you clean your MacBook. Nothing else.
 - **[Mira](https://github.com/max1874/mira)** — A panel summoned with ⌃⇧⌘M: keep the Mac awake, turn the display off, glance at CPU, memory and top processes (read only while it is open). No menu bar icon, no dependencies.
+- **[Barely](https://github.com/max1874/barely)** — Hide the System & App Protection Override indicator in the macOS 27.3 menu bar. One switch, and nothing keeps running.
 
 ### Browser extensions
 
